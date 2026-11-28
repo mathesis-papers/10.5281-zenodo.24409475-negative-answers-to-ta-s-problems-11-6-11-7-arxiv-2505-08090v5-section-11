@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24409475",
     "current_version": 3,
     "doi": "10.5281/zenodo.24409476",
+    "kind": "note",
     "lean_source": {
       "revision": "d9880e9f2c329bb3db982f33791419d5d90126b9",
       "url": "https://github.com/the-omega-institute/trureturing/blob/d9880e9f2c329bb3db982f33791419d5d90126b9/D5/S3/FiniteGroups/Quandles/TaThreeInvariantRefutation.lean"
@@ -55,10 +56,12 @@
     "title": "Negative answers to Ta's Problems 11.6–11.7 (arXiv:2505.08090v5, Section 11, page 27) and a proof of Conjecture 5.13 (arXiv:2508.16772v1, Section 5.2.2, page 17): central-twist counting extending Kamada–Oshiro (2009), Ta (2025), and Nakajima–Yamaguchi (2026)",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-23T02:25:44.087330548Z",
         "revision": "3",
-        "version": 3
+        "version": 3,
+        "version_label": null
       }
     ],
     "work": "ta-2025-problem-11-6-three-invariant-refutation"
